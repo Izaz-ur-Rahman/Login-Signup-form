@@ -1,0 +1,10 @@
+﻿
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1>Dashboard</h1>
+
+<h2>@ViewBag.UserEmail</h2>
+<p>You want to logout?</p>
+<a asp-action="Logout" asp-controller="Home" class="btn btn-success">Logout</a>
